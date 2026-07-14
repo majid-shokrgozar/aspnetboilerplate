@@ -1,10 +1,10 @@
 # Pulse Functional Specification
 
-**Product:** Pulse - Employee Intelligence Platform  
-**Version:** 1.0  
-**Status:** Draft for implementation planning  
-**Source PRD:** Pulse PRD v1.0 Draft  
-**Audience:** Product, design, engineering, QA, data, security, and implementation agents  
+**Product:** Pulse - Employee Intelligence Platform
+**Version:** 1.0
+**Status:** Draft for implementation planning
+**Source PRD:** Pulse PRD v1.0 Draft
+**Audience:** Product, design, engineering, QA, data, security, and implementation agents
 
 ## 1. Purpose
 
@@ -1993,4 +1993,3 @@ Acceptance criteria if implemented:
 | English and Persian | FR-UX-001 |
 | Dark mode | FR-UX-002 |
 | Responsive UI | FR-UX-003 |
-
